@@ -93,7 +93,7 @@ function getEmptyMessage() {
   if (currentFilter === 'active') {
     return '太棒了,沒有未完成的事項!';
   }
-  return '還沒有已完成的事項。';
+  return '目前沒有符合「已完成」篩選的事項。待辦資料仍在清單中；切換至「全部」或「未完成」即可查看。';
 }
 
 /** 依照目前的 todos 陣列與篩選條件,重新畫出整份清單 */
